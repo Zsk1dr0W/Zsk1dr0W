@@ -34,7 +34,7 @@
 
 | Proyecto | Descripción | Stack |
 |---|---|---|
-| [**linuxusbcreator**](https://github.com/Zsk1dr0W/linuxusbcreator) | Utilidad nativa de Linux para crear medios USB booteables de forma segura | ![C](https://img.shields.io/badge/C-0D1170?style=flat-square&logo=c&logoColor=white) |
+| [**linuxusbcreator**](https://github.com/Zsk1dr0W/linuxusbcreator) | Utilidad nativa de Linux para crear medios USB booteables de forma segura | ![C · GTK4](https://img.shields.io/badge/C_%C2%B7_GTK4-0D1170?style=flat-square&logo=gtk&logoColor=white) |
 | [**fedora-nvidia-diagnostics**](https://github.com/Zsk1dr0W/fedora-nvidia-diagnostics) | Diagnóstico y reparación del driver NVIDIA en Fedora | ![Shell](https://img.shields.io/badge/Shell-0D1170?style=flat-square&logo=gnubash&logoColor=white) |
 | [**LPI**](https://github.com/Zsk1dr0W/LPI) | Linux Post Install: scripts por distro y versión (NVIDIA, Secure Boot, desarrollo) | ![Shell](https://img.shields.io/badge/Shell-0D1170?style=flat-square&logo=gnubash&logoColor=white) |
 
@@ -68,7 +68,7 @@
   <tr>
     <td align="right"><b>Sistemas</b></td>
     <td>
-      <img src="https://img.shields.io/badge/C-0D1170?style=flat-square&logo=c&logoColor=white" alt="C" />
+      <img src="https://img.shields.io/badge/C_%C2%B7_GTK4-0D1170?style=flat-square&logo=gtk&logoColor=white" alt="C · GTK4" />
       <img src="https://img.shields.io/badge/Rust-0D1170?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
       <img src="https://img.shields.io/badge/Bash-0D1170?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
     </td>
